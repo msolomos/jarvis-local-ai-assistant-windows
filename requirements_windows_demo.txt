@@ -1,0 +1,26 @@
+# Jarvis Windows demo — pinned dependencies
+# Tested with Python 3.11.9 on Windows 10/11.
+# Update one line at a time and test before bumping all.
+
+# LLM — Q4_K_M GGUF inference, CPU-only by default
+# Install with prebuilt CPU wheel:
+#   pip install llama-cpp-python==0.3.22 --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+llama-cpp-python==0.3.22
+
+# Speech-to-text
+faster-whisper==1.2.1
+
+# Audio I/O + VAD
+sounddevice==0.5.5
+webrtcvad-wheels==2.0.14
+miniaudio==1.71
+
+# Text-to-speech (Microsoft Edge cloud TTS — requires internet)
+edge-tts==7.2.8
+
+# Model downloads
+huggingface_hub==1.14.0
+hf_transfer==0.1.9
+
+# Math
+numpy==2.4.4

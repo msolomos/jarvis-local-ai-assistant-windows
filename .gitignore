@@ -1,0 +1,65 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.pyo
+
+# Virtual environments
+.env/
+.venv/
+.venv311/
+env/
+venv/
+*.conda
+*.env
+*.bak
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# PyInstaller / Python build output (repo root only — frontend/dist/ is shipped)
+/dist/
+build/
+*.spec
+
+# Node
+node_modules/
+
+# Model files
+# (Models are normally downloaded to %USERPROFILE%\.cache\huggingface\hub\
+#  which is outside the repo — these patterns catch them if anyone routes
+#  HF_HOME into the project or drops a GGUF/weights file in by hand.)
+models/
+hf_cache/
+huggingface_cache/
+.cache/
+*.gguf
+*.ckpt
+*.safetensors
+*.pt
+*.bin
+*.onnx
+
+# Audio and log files
+*.wav
+*.mp3
+*.flac
+*.ogg
+chatlog.txt
+
+# Secrets
+.hf_token
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# Logs
+*.log
